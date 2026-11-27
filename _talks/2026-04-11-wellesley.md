@@ -9,6 +9,7 @@ language:
   - en
 mode: "In-person"
 location: "Wellesley, MA"
+participants: 16
 venue: "Wellesley College"
 mainurl: https://aeadataeditor.github.io/projects/project7
 doi: 
