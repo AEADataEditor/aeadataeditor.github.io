@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AEA Data Editor//aeadataeditor.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-06-11-census@aeadataeditor.github.io
+DTSTAMP:20261127T183233Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:Creating reproducible packages when data are confidential
+LOCATION:U.S. Census Bureau\, Washington\, DC
+DESCRIPTION:Talk\nMode: Online\nMore information: https://aeadataeditor.git
+ hub.io/talks/2026-06-11-census
+URL:https://aeadataeditor.github.io/talks/2026-06-11-census
+END:VEVENT
+END:VCALENDAR

@@ -1061,6 +1061,12 @@ var store = [{
         "url": "/talks/2026-05-28-vancouver-cea",
         "teaser": "/images/cea-2026-vancouver-th.jpg"
       },{
+        "title": "Creating reproducible packages when data are confidential",
+        "excerpt":" ","categories": ["dataeditor"],
+        "tags": ["talk"],
+        "url": "/talks/2026-06-11-census",
+        "teaser": null
+      },{
         "title": "Reproducibility from Day 1 to Day T",
         "excerpt":"Abstract Journals require that you share your code and data in a replication package upon acceptance. However, efficient reproducibility starts at the beginning of the research project. Following some best practices from day 1 can not only help you prepare a replication package later, but also make you a more...","categories": [],
         "tags": [],
