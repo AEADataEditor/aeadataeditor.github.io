@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-03-18-syracuse@aeadataeditor.github.io
-DTSTAMP:20261112T213356Z
+DTSTAMP:20261127T163912Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:Reproducible Research with Sensitive and Restricted Data
 LOCATION:Syracuse University  Campbell Public Affairs Institute\, Syracuse\
  , NY
-DESCRIPTION:Workshop\nMode: In-Person\nMore information: https://aeadataedi
- tor.github.io/talks/2026-03-18-syracuse
+DESCRIPTION:Workshop\nMode: In-Person\nEvent information: https://larsvilhu
+ ber.github.io/syracuse-seminar-2026-slides/\nMore information: https://aea
+ dataeditor.github.io/talks/2026-03-18-syracuse
 URL:https://aeadataeditor.github.io/talks/2026-03-18-syracuse
 END:VEVENT
 END:VCALENDAR
