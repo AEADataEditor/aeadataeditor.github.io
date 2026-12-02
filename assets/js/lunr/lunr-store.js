@@ -413,6 +413,12 @@ var store = [{
         "url": "/posts/2026-11-11-zenodo-restricted-deposit",
         "teaser": null
       },{
+        "title": "Sharing digitally obtained data with data editors",
+        "excerpt":"I was reminded today, while attending a panel at SciencesPo, that data sharing for the purpose of verification (read: with data editors) is legal in some EU Member States, while others only make it legal to obtain the data, but not share. All of these tools can, in principle, be...","categories": [],
+        "tags": ["data editor tips","replication packages","terms of use","sharing","EU","TDM"],
+        "url": "/posts/2026-12-02-eu-tdm-article3-implementations",
+        "teaser": null
+      },{
         "title": "Migration of legacy replication packages (pending last packages)",
         "excerpt":"Since July 16, 2019, the American Economic Association has used the AEA Data and Code Repository as the default archive for its supplements. The AEA also announced that it would migrate the historical supplements, hitherto stored as ZIP files on the AEA website, into the AEA Data and Code Repository....","categories": [],
         "tags": [],

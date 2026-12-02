@@ -1,4 +1,234 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://aeadataeditor.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://aeadataeditor.github.io/" rel="alternate" type="text/html" /><updated>2026-11-27T13:32:29-05:00</updated><id>https://aeadataeditor.github.io/feed.xml</id><title type="html">Office of the AEA Data Editor</title><subtitle>(current: Lars Vilhuber)</subtitle><author><name>AEA Data Editor</name></author><entry><title type="html">Creating a restricted-access deposit for data that cannot go into the main replication package</title><link href="https://aeadataeditor.github.io/posts/2026-11-11-zenodo-restricted-deposit" rel="alternate" type="text/html" title="Creating a restricted-access deposit for data that cannot go into the main replication package" /><published>2026-11-11T00:00:00-05:00</published><updated>2026-11-11T00:00:00-05:00</updated><id>https://aeadataeditor.github.io/posts/zenodo-restricted-deposit</id><content type="html" xml:base="https://aeadataeditor.github.io/posts/2026-11-11-zenodo-restricted-deposit"><![CDATA[<p>Sometimes, authors have data that they are allowed to share, but <strong>not openly/without restrictions</strong>.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://aeadataeditor.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://aeadataeditor.github.io/" rel="alternate" type="text/html" /><updated>2026-12-02T12:18:50-05:00</updated><id>https://aeadataeditor.github.io/feed.xml</id><title type="html">Office of the AEA Data Editor</title><subtitle>(current: Lars Vilhuber)</subtitle><author><name>AEA Data Editor</name></author><entry><title type="html">Sharing digitally obtained data with data editors</title><link href="https://aeadataeditor.github.io/posts/2026-12-02-eu-tdm-article3-implementations" rel="alternate" type="text/html" title="Sharing digitally obtained data with data editors" /><published>2026-12-02T00:00:00-05:00</published><updated>2026-12-02T00:00:00-05:00</updated><id>https://aeadataeditor.github.io/posts/eu-tdm-article3-implementations</id><content type="html" xml:base="https://aeadataeditor.github.io/posts/2026-12-02-eu-tdm-article3-implementations"><![CDATA[<p>I was reminded today, while attending a <a href="https://www.sciencespo.fr/recherche/fr/evenements/proteger-les-donn%C3%A9es-de-la-recherche/">panel at SciencesPo</a>, that data sharing for the purpose of verification (read: with data editors) is legal in some EU Member States, while others only make it legal to <strong>obtain</strong> the data, but not <strong>share</strong>. All of these tools can, in principle, be leveraged to allow for some sort of verification - either by sending the data to a verifier, or by allowing access to the institution’s environment for the purpose of verification.</p>
+
+<p>Just thought you might want to know.</p>
+
+<!-- more -->
+
+<p>Here’s an (AI-generated) overview:</p>
+
+<h2 id="summary-of-academic-benefits-of-article-3">Summary of Academic Benefits of Article 3</h2>
+
+<ul>
+  <li><strong>Immunity from Publisher Opt-Outs:</strong> Unlike commercial TDM under Article 4, rightsholders <strong>cannot opt out</strong> of scientific research TDM under Article 3 using <code class="language-plaintext highlighter-rouge">robots.txt</code>, metadata tags, or website terms of service.</li>
+  <li><strong>No Contractual Overrides (Article 7(1)):</strong> Any license clause in a university journal subscription or database contract attempting to prohibit or restrict text and data mining for scientific research is legally <strong>unenforceable</strong>.</li>
+  <li><strong>Zero Licensing Fees:</strong> Research organizations and cultural heritage institutions (libraries, museums, archives) do not have to pay additional TDM licensing fees or clear individual permissions for works they already have lawful access to (such as open-access web pages or subscribed journals).</li>
+  <li><strong>Support for Reproducibility &amp; Peer Review:</strong> Article 3(2) explicitly allows institutions to <strong>retain copies of mined datasets</strong> under appropriate security measures for as long as necessary to verify scientific results, thus allowing for empirical reproducibility.</li>
+</ul>
+
+<p>However,</p>
+
+<ul>
+  <li><strong>Article 3</strong> does not include an exception to <strong>transmit those copies</strong> to the public or outside peer reviewers.</li>
+  <li>Certain countries have gone beyond <strong>Article 3(2)</strong> by allowing transmission to outside peer reviewers (see below).</li>
+</ul>
+
+<h2 id="national-implementations-all-27-eu-member-states--norway-switzerland--uk">National Implementations: All 27 EU Member States + Norway, Switzerland &amp; UK</h2>
+
+<p>Article 3 of the DSM Directive  covers <strong>reproduction and extraction</strong> (making copies to analyze and store securely) and does not itself grant a right to distribute or make copyrighted datasets available to the public. However, <strong>three EU Member States (<code class="language-plaintext highlighter-rouge">★</code>)</strong> (<strong>Austria, Germany, and Hungary</strong>) explicitly extended their scientific research TDM exceptions to allow <strong>making copies available</strong> to a closed group of persons for joint research or to third parties for verifying the quality of research. Italy and Slovenia allow communication to the public of the <strong>results</strong> of TDM research, but not of the mined copies themselves. Slovenia also has a separate, limited scientific research exception (Art. 57c ZASP) that lets third parties reproduce up to 15% of a work to review the quality of a research project.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Country</th>
+      <th style="text-align: left">National Statute / Provision</th>
+      <th style="text-align: left">Broader Data Sharing (<code class="language-plaintext highlighter-rouge">★</code>) &amp; Notable Scope</th>
+      <th style="text-align: left">Link to National Law / Official Source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Austria</strong> <code class="language-plaintext highlighter-rouge">★</code></td>
+      <td style="text-align: left">Copyright Act (<em>Urheberrechtsgesetz</em> – UrhG), § 42h(1)–(2)</td>
+      <td style="text-align: left"><strong>★ Broader Sharing:</strong> § 42h(2) permits making TDM copies available to a specifically delimited group of persons for joint scientific research, or to individual third parties to verify the quality of scientific research, for non-commercial purposes.</td>
+      <td style="text-align: left"><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10001848&amp;Paragraf=42h">RIS Austria – § 42h UrhG</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Belgium</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Code of Economic Law (<em>Wetboek van economisch recht</em>), Art. XI.191/1 &amp; XI.217/1</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://economie.fgov.be/en/themes/intellectual-property/intellectual-property-rights/copyright-and-related-rights/copyright/european-directive-copyright">FPS Economy Belgium – DSM Overview</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Bulgaria</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright and Neighbouring Rights Act (<em>ЗАПСП</em>), Art. 26ж</td>
+      <td style="text-align: left">Standard Art. 3 scope; includes strict response timelines if technical measures block lawful TDM access.</td>
+      <td style="text-align: left"><a href="https://lex.bg/laws/ldoc/2133094401">Lex.bg – Copyright Act (ЗАПСП)</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Croatia</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright and Related Rights Act (<em>Zakon o autorskom pravu</em>, NN 111/2021), Art. 187</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1943.html">Narodne Novine – NN 111/2021</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Cyprus</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright and Related Rights Law (Law 59/1976, as amended by Law 144(I)/2022), Art. 7(2)(ιη)</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="http://www.cylaw.org/nomoi/enop/non-ind/1976_1_59/full.html">Cylaw – Copyright Law 59/1976</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Czechia</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright Act (<em>Autorský zákon</em>, Act No. 121/2000 Coll.), § 39d</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.e-sbirka.cz/sb/2000/121">e-Sbírka – Act No. 121/2000 Coll.</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Denmark</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright Act (<em>Ophavsretsloven</em>), § 11b</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.retsinformation.dk/eli/lta/2023/1093">Retsinformation – Ophavsretsloven</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Estonia</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright Act (<em>Autoriõiguse seadus</em>), § 19(3¹)</td>
+      <td style="text-align: left">Standard Art. 3 TDM scope; separate research/teaching exceptions govern limited sharing.</td>
+      <td style="text-align: left"><a href="https://www.riigiteataja.ee/en/eli/504012022003/consolide">Riigi Teataja – Copyright Act (English)</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Finland</strong></td>
+      <td style="text-align: left">Copyright Act (<em>Tekijänoikeuslaki</em>, 404/1961), Section 13b(2)</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.finlex.fi/fi/laki/ajantasa/1961/19610404">Finlex – Tekijänoikeuslaki 404/1961</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>France</strong></td>
+      <td style="text-align: left">Intellectual Property Code (<em>Code de la propriété intellectuelle</em>), Art. L. 122-5-3 (II)</td>
+      <td style="text-align: left">Standard Art. 3 scope (§ II): copies stored securely and may be retained exclusively for scientific research, including verification of results. (The deletion requirement in § III applies only to the general, non-research TDM exception.)</td>
+      <td style="text-align: left"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044365629">Légifrance – Art. L. 122-5-3 CPI</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Germany</strong> <code class="language-plaintext highlighter-rouge">★</code></td>
+      <td style="text-align: left">Copyright Act (<em>Urheberrechtsgesetz</em> – UrhG), § 60d</td>
+      <td style="text-align: left"><strong>★ Broader Sharing:</strong> Explicitly allows making corpora publicly available to a specifically delimited circle of persons for joint research or peer verification (§ 60d(4)).</td>
+      <td style="text-align: left"><a href="https://www.gesetze-im-internet.de/urhg/__60d.html">Gesetze im Internet – § 60d UrhG</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Greece</strong></td>
+      <td style="text-align: left">Copyright Act (Law 2121/1993, as amended by Law 4996/2022), Art. 21A</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.opi.gr/en/library/law-2121-1993">OPI Greece – Law 2121/1993</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Hungary</strong> <code class="language-plaintext highlighter-rouge">★</code></td>
+      <td style="text-align: left">Copyright Act (<em>Szerzői jogi törvény</em>, Act LXXVI of 1999), Section 35/A(2)–(3)</td>
+      <td style="text-align: left"><strong>★ Broader Sharing:</strong> § 35/A(3) permits making TDM copies available on demand to a closed group of persons within a research collaboration or for the professional evaluation of a scientific work, if not for (even indirect) profit, and only to the extent and for as long as needed.</td>
+      <td style="text-align: left"><a href="https://njt.hu/jogszabaly/1999-76-00-00">Nemzeti Jogszabálytár – Act LXXVI of 1999</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Ireland</strong></td>
+      <td style="text-align: left">EU (Copyright and Related Rights in the DSM) Regulations 2021 (S.I. No. 567/2021), Reg. 4 / CRRA Sec. 53A</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.irishstatutebook.ie/eli/2021/si/567/made/en/print">Irish Statute Book – S.I. No. 567/2021</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Italy</strong></td>
+      <td style="text-align: left">Copyright Law (<em>Legge sul diritto d’autore</em>, Law No. 633/1941), Art. 70-ter</td>
+      <td style="text-align: left">Permits communication to the public of research <strong>results</strong> when expressed in new original works (Art. 70-ter(1)); copies may be retained only for scientific research, including verification (Art. 70-ter(6)), with no sharing of the copies.</td>
+      <td style="text-align: left"><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633">Normattiva – Legge 633/1941</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Latvia</strong></td>
+      <td style="text-align: left">Copyright Law (<em>Autortiesību likums</em>), Section 21²</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://likumi.lv/ta/en/en/id/5138-copyright-law">Likumi.lv – Copyright Law</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Lithuania</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Law on Copyright and Related Rights (No. VIII-1185), Art. 22²</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.e-tar.lt/portal/lt/legalAct/TAR.551F0CDE5B64/asr">e-TAR – Copyright Law VIII-1185</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Luxembourg</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Law of 18 April 2001 on Copyright (as amended by Law of 1 April 2022), Art. 10(16°)</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://legilux.public.lu/eli/etat/leg/loi/2001/04/18/n2/jo">Legilux – Copyright Law</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Malta</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright and Related Rights in the Digital Single Market Regulations (S.L. 415.08), Reg. 4</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://legislation.mt/eli/sl/415.8/eng">Legislation Malta – S.L. 415.08</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Netherlands</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright Act (<em>Auteurswet</em>), Art. 15n</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://wetten.overheid.nl/BWBR0001886/#HoofdstukI_Paragraaf6_Artikel15n">Wetten.nl – Auteurswet Art. 15n</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Poland</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Act on Copyright and Related Rights (<em>Ustawa o prawie autorskim i prawach pokrewnych</em>), Art. 26²</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001254">ISAP – Dz.U. 2024 poz. 1254</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Portugal</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Code of Copyright and Related Rights (<em>Código do Direito de Autor</em>), Art. 75(2)(v)</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214266126">Diário da República – Decreto-Lei n.º 47/2023</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Romania</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Law No. 8/1996 on Copyright and Related Rights (as amended by Law 69/2022), Art. 36¹</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://legislatie.just.ro/Public/DetaliiDocument/7816">Portal Legislativ – Legea nr. 8/1996</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Slovakia</strong> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Copyright Act (<em>Autorský zákon</em>, Act No. 185/2015 Coll.), § 51b</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/185/">Slov-Lex – Act No. 185/2015 Coll.</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Slovenia</strong></td>
+      <td style="text-align: left">Copyright and Related Rights Act (<em>ZASP</em>), Art. 57b (see also Art. 57c)</td>
+      <td style="text-align: left">Copies retained securely for verification (57b(3)); sharing and making available the <strong>results</strong> of TDM permitted subject to a three-step test (57b(5)); rightholders must provide access blocked by technical measures within <strong>72 hours</strong> (57b(4)). Separately, Art. 57c lets third parties reproduce up to 15% of a work to review the quality of a research project.</td>
+      <td style="text-align: left"><a href="https://pisrs.si/pregledPredpisa?id=ZAKO403">PISRS – Copyright Act (ZASP)</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Spain</strong></td>
+      <td style="text-align: left">Royal Decree-Law 24/2021 (<em>Real Decreto-ley 24/2021</em>), Art. 67</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910">BOE – Real Decreto-ley 24/2021</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Sweden</strong></td>
+      <td style="text-align: left">Copyright Act (<em>Upphovsrättslagen</em>, 1960:729), Chapter 2, Section 15b</td>
+      <td style="text-align: left">Standard Art. 3 scope (reproduction/extraction &amp; secure retention).</td>
+      <td style="text-align: left"><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/">Riksdagen – Lag (1960:729)</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Norway</strong> <em>(EEA)</em></td>
+      <td style="text-align: left">Copyright Act (<em>Åndsverkloven</em>), § 50f (adopted 24 Nov 2026, Lovvedtak 2 (2026–2027), via Prop. 41 LS (2025–2026))</td>
+      <td style="text-align: left">Implements DSM Art. 3 as an EEA state; covers reproduction and secure storage for research/cultural heritage TDM.</td>
+      <td style="text-align: left"><a href="https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-002/?all=true">Stortinget – Lovvedtak 2 (2026–2027)</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Switzerland</strong> <em>(Non-EU)</em> <code class="language-plaintext highlighter-rouge">†</code></td>
+      <td style="text-align: left">Federal Act on Copyright and Related Rights (CopA / URG), Art. 24d</td>
+      <td style="text-align: left">Own national TDM exception (not DSM); covers reproduction for scientific research without opt-out, but narrower on database/sharing rules.</td>
+      <td style="text-align: left"><a href="https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_24_d">Fedlex – Swiss Copyright Act Art. 24d</a></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>United Kingdom</strong> <em>(Non-EU)</em></td>
+      <td style="text-align: left">Copyright, Designs and Patents Act 1988 (CDPA), Section 29A</td>
+      <td style="text-align: left">Pre-Brexit UK exception; permits copying for computational analysis strictly for <strong>non-commercial research</strong>, prohibits transferring copies to others without authorization.</td>
+      <td style="text-align: left"><a href="https://www.legislation.gov.uk/ukpga/1988/48/section/29A">Legislation.gov.uk – CDPA 1988 Sec. 29A</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="eu-regulation--implementations">EU Regulation &amp; Implementations</h3>
+
+<ul>
+  <li><strong>EU Legislation:</strong> <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0790">Article 3, Directive (EU) 2019/790 (DSM Directive)</a> — Mandatory copyright exception for text and data mining (TDM) by research organizations and cultural heritage institutions for scientific research.</li>
+  <li><strong>Official EU Transposition Registry:</strong> <a href="https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=celex:32019L0790">EUR-Lex National Transposition Measures (2019/790)</a> — Official database of national implementing laws notified by all 27 EU Member States.</li>
+</ul>
+
+<hr />
+
+<p><em>Overview generated by Gemini (unknown version, Google AI Search); verification by Claude (Opus 5.5) on 2026-12-02. Rows marked <code class="language-plaintext highlighter-rouge">†</code> could not be verified against the statute text (official sources block automated access); their links resolve, but article numbers and descriptions are unconfirmed.</em></p>]]></content><author><name>AEA Data Editor</name></author><category term="data editor tips" /><category term="replication packages" /><category term="terms of use" /><category term="sharing" /><category term="EU" /><category term="TDM" /><summary type="html"><![CDATA[I was reminded today, while attending a panel at SciencesPo, that data sharing for the purpose of verification (read: with data editors) is legal in some EU Member States, while others only make it legal to obtain the data, but not share. All of these tools can, in principle, be leveraged to allow for some sort of verification - either by sending the data to a verifier, or by allowing access to the institution’s environment for the purpose of verification. Just thought you might want to know.]]></summary></entry><entry><title type="html">Creating a restricted-access deposit for data that cannot go into the main replication package</title><link href="https://aeadataeditor.github.io/posts/2026-11-11-zenodo-restricted-deposit" rel="alternate" type="text/html" title="Creating a restricted-access deposit for data that cannot go into the main replication package" /><published>2026-11-11T00:00:00-05:00</published><updated>2026-11-11T00:00:00-05:00</updated><id>https://aeadataeditor.github.io/posts/zenodo-restricted-deposit</id><content type="html" xml:base="https://aeadataeditor.github.io/posts/2026-11-11-zenodo-restricted-deposit"><![CDATA[<p>Sometimes, authors have data that they are allowed to share, but <strong>not openly/without restrictions</strong>.</p>
 
 <p>This post describes one solution: a <strong>restricted, but shareable</strong> supplementary deposit, which is linked to the main replication package. I will use openICPSR (the AEA main repository) and Zenodo (for the supplement) but similar methods can be used within a single repository, or across different pairs of repositories (though details will be different).</p>
 
@@ -1201,191 +1431,4 @@ loaded via a namespace (and not attached):
       <p>Arel-Bundock V (2022). “modelsummary: Data and Model Summaries in R.” Journal of Statistical Software, 103(1), 1–23. <a href="https://doi.org/10.18637/jss.v103.i01">https://doi.org/10.18637/jss.v103.i01</a>. <a href="#fnref:modelsummary" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
-</div>]]></content><author><name>AEA Data Editor</name></author><category term="data editor tips" /><category term="replication packages" /><category term="code" /><category term="Excel" /><summary type="html"><![CDATA[I sometimes see researchers doing much copy-pasting between output from Stata/R/MATLAB and Excel, to create tables. This is a lot of work, the source of many copy-paste errors, and a bad idea. I describe here one way to avoid this, even when the researcher does not want to invest in a new tool.]]></summary></entry><entry><title type="html">How to respond to data provider requests for data removal (take-down requests)</title><link href="https://aeadataeditor.github.io/posts/2024-11-01-psid-requests" rel="alternate" type="text/html" title="How to respond to data provider requests for data removal (take-down requests)" /><published>2024-11-01T00:00:00-04:00</published><updated>2024-11-01T00:00:00-04:00</updated><id>https://aeadataeditor.github.io/posts/psid-requests</id><content type="html" xml:base="https://aeadataeditor.github.io/posts/2024-11-01-psid-requests"><![CDATA[<p>The <a href="https://www.aeaweb.org/journals/data/data-code-policy">AEA Data and Code Availability Policy</a> asks that authors provide access to all data used in a published paper. But it also acknowledges that there are cases where data cannot be shared. This may be due to privacy concerns, proprietary rights to the data that are not the author’s, or terms of use that prohibit the sharing, redistribution, or publication of data.</p>
-
-<p>So what happens when an author inadvertently does share such data, and the data provider finds out, and is not happy? Let’s call this a “take-down request.” The data provider asks that the author remove the data from the replication package. But the author is committed (by <a href="https://www.aeaweb.org/journals/forms/data-code-archive-agreement">signing an agreement</a>) to not withdrawing the replication package. How to proceed? Read on!</p>
-
-<!-- more -->
-
-<h2 id="in-a-nutshell">In a nutshell</h2>
-
-<p>The gist of the solution is the following, for AEA manuscripts (which I obviously know well), but probably similarly for other journals:</p>
-
-<ul>
-  <li>Remove the infringing data from V1 of the replication package.</li>
-  <li>[Ideally] Create a new, separate deposit that is in compliance with the data provider’s terms of use.</li>
-  <li>Document the new location of the now absent data in the README of the replication package.</li>
-  <li>Submit the revised replication package to the journal.</li>
-  <li>The journal publishes V2 of the replication package, which is now compliant.</li>
-</ul>
-
-<h2 id="an-example-psid-data">An example: PSID data</h2>
-
-<p>For years, I as Data Editor have alerted authors when I detected data that infringes on terms of use. Two of the most frequent cases are the Panel Study of Income Dynamics (PSID) and the UNSD’s Comtrade data. We even have an <a href="https://www.aeaweb.org/journals/data/faq#psid">FAQ entry dedicated to the PSID case</a> and a <a href="https://github.com/AEADataEditor/replication-template/blob/master/sample-language-report.md?plain=1#L243">copy-and-paste entry in our “most frequent errors” document</a>.</p>
-
-<p>But what if PSID data does end up in a deposit, either because I missed it (believe it or not, I’m not perfect), or because the replication package was published before the Data Editor was appointed?<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> In fact, on November 1, 2024, the folks at PSID did just that: Contacted a large number of authors that had included PSID data in their replication packages, asking them to remove the data.</p>
-
-<p>It is worth reminding that the <a href="https://simba.isr.umich.edu/U/CondUse.aspx">PSID terms of use</a>, which everybody agrees to when downloading the data, are quite clear:</p>
-
-<blockquote>
-  <ol>
-    <li>Not transfer PSID public data that has been downloaded from the website, including user-created data extracts, to any third parties…</li>
-  </ol>
-</blockquote>
-
-<blockquote>
-  <p>So what can authors do?</p>
-</blockquote>
-
-<h3 id="preliminary-steps">Preliminary steps</h3>
-
-<p>The first steps involve getting access to your own replication package. This may differ by when the replication package was published.<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup></p>
-
-<ul>
-  <li>For authors with papers published before 2019 (approximately)
-    <ul>
-      <li>All authors will need to get an openICPSR login, which will serve them both for the changes to the AEA and for creating the new PSID deposit.</li>
-      <li>They will need to request access to the deposit. The <a href="https://www.openicpsr.org/openicpsr/contactUs">openICPSR helpdesk</a> may be able to help with that. The authors should mention the URL or DOI, and the openICPSR login they want the deposit associated with.</li>
-    </ul>
-  </li>
-  <li>
-    <p>For authors with more recent papers:</p>
-
-    <ul>
-      <li>They will need to re-create an ICPSR account <strong>with the same email as previously used</strong> since <a href="https://researcherpassport.icpsr.umich.edu/help">ICPSR changed their login system in Feb 2024</a>. The <a href="https://www.openicpsr.org/openicpsr/contactUs">openICPSR helpdesk</a> may help with that.</li>
-      <li>They need to then <a href="https://www.aeaweb.org/journals/data/revisions-policy#createnewversion">create a new version</a>.</li>
-    </ul>
-  </li>
-</ul>
-
-<p><img src="/images/icpsr-create-new-version.png" alt="Create a new version" />]</p>
-
-<h3 id="rules-that-apply-to-revisions-of-replication-packages">Rules that apply to revisions of replication packages</h3>
-
-<p>Here are a few simple rules:</p>
-
-<ul>
-  <li>The modified package should differ only as necessary from the original package. Less work for the author, greater clarity for replicators, everybody wins.</li>
-  <li>Journal-specific policies may apply. For instance, the AEA has a <a href="https://www.aeaweb.org/journals/data/revisions-policy">Policy on Revisions of Data and Code Deposits in the AEA Data and Code Repository</a>. Among other things, it requires that all changes be clearly identified.</li>
-</ul>
-
-<h3 id="fixing-the-problem">Fixing the problem</h3>
-
-<p>Once the preliminaries are done, here’s what authors need to do to remain compliant with AEA policy (similar rules may apply at other journals):</p>
-
-<ul>
-  <li>PSID actually has a way to properly and openly preserve the user-created extracts in compliance with their terms of use. It is the <a href="https://www.openicpsr.org/openicpsr/psid">PSID Repository on openICPSR</a>.</li>
-  <li>For sake of discussion, the “original replication package” is V1. The replacement replication package will be V2.</li>
-</ul>
-
-<p><img src="/images/psid-repository.png" alt="Image of PSID repository" /></p>
-
-<ul>
-  <li>For sake of discussion, consider the case where V1 contains a single file <code class="language-plaintext highlighter-rouge">psid.dta</code>.</li>
-</ul>
-
-<h4 id="psid-deposit">PSID deposit</h4>
-
-<ul>
-  <li>Authors should <a href="https://www.openicpsr.org/openicpsr/psid/deposit-instructions">create a new deposit at the PSID repository</a> with title “<strong>Supplementary data</strong> for: [NAME OF THE MANUSCRIPT]”.
-    <ul>
-      <li>Put into it ONLY the PSID data <code class="language-plaintext highlighter-rouge">psid.dta</code>. Do not put other things into this deposit.</li>
-      <li>You might want to add the <strong>DOI</strong> of V1 and the <strong>DOI</strong> of the manuscript in the “Related publications” section  (use the <code class="language-plaintext highlighter-rouge">Import from DOI</code> functionality, choose <code class="language-plaintext highlighter-rouge">is supplemented by</code> for the <code class="language-plaintext highlighter-rouge">Relationship</code> field)</li>
-      <li>Publish it.</li>
-      <li>Remember the DOI (not the URL). Call this the “[PSID DOI]”. Replace this with the <strong>actual</strong> DOI everywhere it is mentioned below!</li>
-    </ul>
-  </li>
-</ul>
-
-<h4 id="back-in-the-aea-deposit">Back in the AEA deposit</h4>
-
-<ul>
-  <li>Log on to the V1 deposit. You should be in “Modifying” mode.</li>
-  <li>Remove (delete) the same PSID data (<code class="language-plaintext highlighter-rouge">psid.dta</code>) you just uploaded into the PSID deposit, from the openICPSR AEA deposit V1.</li>
-  <li>Update the README with “PSID data for this package can be obtained from [PSID DOI]” in an appropriate location. The ideal README follows the <a href="https://doi.org/10.5281/zenodo.7293838">Template README published by the Social Science Data Editors</a>, but make only minimal changes to the README in this deposit.
-    <ul>
-      <li>Delete the old README (<em>completely</em>),</li>
-      <li>Upload the new README (in PDF format) to the same location the original one was</li>
-    </ul>
-  </li>
-  <li><a href="https://www.aeaweb.org/journals/data/revisions-policy#identifying">Create a <code class="language-plaintext highlighter-rouge">CHANGES.txt</code>.</a>  Identify changes made. E.g. “V2: Moved PSID data to [PSID DOI]”.  It should look something like this:</li>
-</ul>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>V1: Original deposit
-V2: PSID data moved to [PSID DOI]
-</code></pre></div></div>
-<ul>
-  <li>Upload the <code class="language-plaintext highlighter-rouge">CHANGES.txt</code>.</li>
-  <li>Link to the [PSID DOI] in the “Related publications” section of the deposit (use the <code class="language-plaintext highlighter-rouge">Import from DOI</code> functionality, choose <code class="language-plaintext highlighter-rouge">is supplemented by</code> for the <code class="language-plaintext highlighter-rouge">Relationship</code> field)</li>
-  <li>You <em>may</em> have to add the “manuscript number” to the metadata, see <a href="https://aeadataeditor.github.io/aea-de-guidance/data-deposit-aea.html#scope-of-project-section">this link</a>. Use the last part of the DOI of the paper, e.g. if the paper DOI is <code class="language-plaintext highlighter-rouge">https://doi.org/10.1257/aer.p20161120</code> then the “manuscript number” should be <code class="language-plaintext highlighter-rouge">aer.p20161120</code>.</li>
-  <li><a href="https://aeadataeditor.github.io/aea-de-guidance/data-deposit-aea.html#submitting-to-the-data-editor">Re-Submit to the AEA</a></li>
-  <li>Contact the <a href="https://www.openicpsr.org/openicpsr/contactUs">openICPSR helpdesk</a> and ask them to “Unpublish” the V1 deposit.</li>
-</ul>
-
-<p><img src="/images/project-submit.png" alt="(Re-)Submit to the AEA" /></p>
-
-<h3 id="the-end-state">The end state</h3>
-
-<p>After all the fixes,</p>
-
-<ul>
-  <li>V1 is still visible, but can no longer be downloaded.</li>
-</ul>
-
-<p><img src="/images/openICPSR-study-unpublished.png" alt="Unpublished deposit shows banner" /></p>
-
-<ul>
-  <li>the PSID deposit is now available. Users who want to download the data have to agree to the PSID’s terms of use. You are now in compliance with the PSID’s terms of use!</li>
-  <li>V2 is published, contains no PSID data, links to the PSID deposit, and remains otherwise available to replicators. You are still in compliance with the AEA publication agreements and your obligations as an AEA author!</li>
-</ul>
-
-<h3 id="an-example">An example</h3>
-
-<p>Fran Blau and Larry Kahn had a JEL article (with replication package!) back in 2016:</p>
-
-<blockquote>
-  <p>Blau, Francine D., and Lawrence M. Kahn. “The Gender Wage Gap: Extent, Trends, and Explanations.” Journal of Economic Literature 55, no. 3 (September 2017): 789–865. <a href="https://doi.org/10.1257/jel.20160995">https://doi.org/10.1257/jel.20160995</a>.</p>
-</blockquote>
-
-<p>The relevant original replication package was migrated to openICPSR in 2019, and its contents can still be viewed here, <strong>but not downloaded</strong>:</p>
-
-<blockquote>
-  <p>Blau, Francine D., and Kahn, Lawrence M. Replication data for: The Gender Wage Gap: Extent, Trends, and Explanations. Nashville, TN: American Economic Association [publisher], 2017. Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor], 2019-10-12. <a href="https://doi.org/10.3886/E113913V1">https://doi.org/10.3886/E113913V1</a></p>
-</blockquote>
-
-<p>The amended replication package is now available, and linked from the earlier one (note the V2, and the later publication date):</p>
-
-<blockquote>
-  <p>Blau, Francine D., and Kahn, Lawrence M. Replication data for: The Gender Wage Gap: Extent, Trends, and Explanations. Nashville, TN: American Economic Association [publisher], 2024. Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor], 2024-11-14. <a href="https://doi.org/10.3886/E113913V2">https://doi.org/10.3886/E113913V2</a></p>
-</blockquote>
-
-<p>The required <code class="language-plaintext highlighter-rouge">CHANGES.txt</code> reads</p>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>V1: Original version
-V2: Moved PSID data to https://doi.org/10.3886/E210483V1 and updated README.
-</code></pre></div></div>
-
-<p>and the new PSID deposit is referenced there, in the related publications, and in the README.</p>
-
-<blockquote>
-  <p>Kahn, Lawrence, and Francine Blau. “Supplementary for: Francine D. Blau and Lawrence M. Kahn, ‘The Gender Wage Gap: Extent, Trends, and Explanations’, Journal of Economic Literature , 55 ,3 (Sept 2017): 789-865.” ICPSR - Interuniversity Consortium for Political and Social Research, 2024. <a href="https://doi.org/10.3886/E210483V1">https://doi.org/10.3886/E210483V1</a>.<sup id="fnref:note"><a href="#fn:note" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p>
-</blockquote>
-
-<h3 id="conclusion">Conclusion</h3>
-
-<p>The problem outlined above is not unique to the PSID. We have seen “takedown” requests from the German Socio-Economic Panel and others, and I have prevented inadvertent publication of UNSD Comtrade data, Compustat data, commercial data, PII-laden data, etc. The PSID is relatively unique in that it has a mechanism to actually preserve the author-created extracts. A few other such mechanisms exist, but they are by no means universal. Most “takedown” requests can only be satisfied with the deletion of data, and the inclusion of detailed information on how others can obtain the data from the original data provider - an error-prone and not ideal process.</p>
-
-<p>Authors should feel free to reach out to their journal’s data and reproducibility editor with questions about the available options.</p>
-<div class="footnotes" role="doc-endnotes">
-  <ol>
-    <li id="fn:1">
-      <p>I was appointed as Data Editor position  in 2018, and we started verification of packages in 2019. We also only do a cursory review of Papers and Proceedings, though they remain subject to the same Data and Code Availability Policy. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:2">
-      <p>The dividing line is approximately Oct 1, 2019. In 2019, <a href="https://aeadataeditor.github.io/aea-supplement-migration/programs/aea201910-migration.html">we migrated approximately 2,500 older replication packages into openICPSR</a>. Authors were not involved in this process, and so do not have operational access to the replication package. They do, however, have ownership of the deposit, and can request access to it. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:note">
-      <p>A shorter and perfectly acceptable name would have been “Supplementary for: The Gender Wage Gap: Extent, Trends, and Explanations”. The supplementary data could also be linked back to the original replication package, for clarity. <a href="#fnref:note" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-  </ol>
-</div>]]></content><author><name>AEA Data Editor</name></author><category term="data editor tips" /><category term="replication packages" /><category term="terms of use" /><summary type="html"><![CDATA[The AEA Data and Code Availability Policy asks that authors provide access to all data used in a published paper. But it also acknowledges that there are cases where data cannot be shared. This may be due to privacy concerns, proprietary rights to the data that are not the author’s, or terms of use that prohibit the sharing, redistribution, or publication of data. So what happens when an author inadvertently does share such data, and the data provider finds out, and is not happy? Let’s call this a “take-down request.” The data provider asks that the author remove the data from the replication package. But the author is committed (by signing an agreement) to not withdrawing the replication package. How to proceed? Read on!]]></summary></entry></feed>
+</div>]]></content><author><name>AEA Data Editor</name></author><category term="data editor tips" /><category term="replication packages" /><category term="code" /><category term="Excel" /><summary type="html"><![CDATA[I sometimes see researchers doing much copy-pasting between output from Stata/R/MATLAB and Excel, to create tables. This is a lot of work, the source of many copy-paste errors, and a bad idea. I describe here one way to avoid this, even when the researcher does not want to invest in a new tool.]]></summary></entry></feed>
