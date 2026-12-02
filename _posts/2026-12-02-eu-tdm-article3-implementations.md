@@ -18,8 +18,9 @@ Just thought you might want to know.
 
 <!-- more -->
 
-Here's an (AI-generated) overview:
+Here's an (AI-generated) overview. An original draft was created by Gemini, Claude revised. I personally only inspected the German and French laws, since I already knew about them. So *caveat emptor*.
 
+<div class="ai-generated" markdown="1">
 
 ## Summary of Academic Benefits of Article 3
 
@@ -74,6 +75,8 @@ Article 3 of the DSM Directive  covers **reproduction and extraction** (making c
 
 - **EU Legislation:** [Article 3, Directive (EU) 2019/790 (DSM Directive)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0790) — Mandatory copyright exception for text and data mining (TDM) by research organizations and cultural heritage institutions for scientific research.
 - **Official EU Transposition Registry:** [EUR-Lex National Transposition Measures (2019/790)](https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=celex:32019L0790) — Official database of national implementing laws notified by all 27 EU Member States.
+
+</div>
 
 ---
 
