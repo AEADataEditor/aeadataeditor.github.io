@@ -1,7 +1,37 @@
-# Custom CSS
+/* Custom CSS */
 
-# add a class background for R, Stata, and Python code blocks
+/* add a class background for R, Stata, and Python code blocks */
 div.language-r, div.language-stata, div.language-python {
   background-color: #f4f4f4;
   border: 1px solid #d9d9d9;
+}
+
+/* Blocks written primarily by AI.
+   Usage in Markdown:
+     <div class="ai-generated" markdown="1">
+     ...
+     </div>
+   Optional custom label: add data-label="..." to the div. */
+.ai-generated {
+  position: relative;
+  margin: 2em 0;
+  padding: 2.4em 1em 1em;
+  background: #f5f2fb;
+  border-left: 4px solid #7a5cc4;
+  border-radius: 4px;
+}
+.ai-generated::before {
+  content: "\1F916  AI-generated";
+  position: absolute;
+  top: 0.5em;
+  left: 1em;
+  font-size: 0.75em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7a5cc4;
+}
+.ai-generated[data-label]::before {
+  content: "\1F916  " attr(data-label);
+  text-transform: none;
 }
