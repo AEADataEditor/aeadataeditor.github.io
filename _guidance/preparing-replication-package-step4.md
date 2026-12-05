@@ -6,9 +6,15 @@ date: 2026-02-16
 
 [◀ Back to Checklist](preparing-replication-package) | [Back to Details](preparing-replication-package-details) | [◀ Previous: Step 3](preparing-replication-package-step3) | [Next: Step 5 ▶](preparing-replication-package-step5)
 
-Displays (figures and tables) should be written out to external files, and the authors' versions, as used in the manuscript, should be provided. In the prototypical replication package structure above, these files would be in the `results` directory.
+Displays (figures and tables) should be written out to external files. The output folder should be empty or dynamically created, and the authors' versions, as used in the manuscript, should be provided in a separate folder. In the prototypical replication package structure above, tables and figures would be in the `results` directory.
 
 > Reference: <https://larsvilhuber.github.io/self-checking-reproducibility/03-automatically_saving_figures.html> and <https://github.com/labordynamicsinstitute/replicability-training/wiki/How-to-output-tables-and-figures>
+
+## Output folder
+
+The output folder should be **empty** in the replication package that is uploaded or tested. You can preserve your previous results in a separate folder (e.g. `results_reference`). This allows you, or the verification system, to clearly show that your code writes out those displays. 
+
+You can also simply create the output folder dynamically in your code if it does not exist, ensuring that it is always available for writing displays.
 
 ## Figures
 
