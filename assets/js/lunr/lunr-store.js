@@ -156,7 +156,7 @@ var store = [{
         "teaser": null
       },{
         "title": "Step 4: Displays",
-        "excerpt":"◀ Back to Checklist Back to Details ◀ Previous: Step 3 Next: Step 5 ▶ Displays (figures and tables) should be written out to external files, and the authors’ versions, as used in the manuscript, should be provided. In the prototypical replication package structure above, these files would be in...","categories": [],
+        "excerpt":"◀ Back to Checklist Back to Details ◀ Previous: Step 3 Next: Step 5 ▶ Displays (figures and tables) should be written out to external files. The output folder should be empty or dynamically created, and the authors’ versions, as used in the manuscript, should be provided in a separate...","categories": [],
         "tags": [],
         "url": "/aea-de-guidance/preparing-replication-package-step4",
         "teaser": null

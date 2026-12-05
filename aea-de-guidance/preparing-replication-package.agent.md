@@ -69,7 +69,7 @@ Print off (as PDF or on paper) the following checklist, and tick off each item a
   - [ ] For Stata, these packages are installed into a subdirectory in the project (`$rootdir/ado`, `$basedir/adofiles`, etc.), and used by the code.
   - [ ] For R, `renv` is used (exceptions made for other package management systems if such a system is explained).
   - [ ] For Python, environments are used (native `venv` or `conda`), and the necessary top-level requirements specified (no OS-specific dependencies are included).
-- [ ] [**Step 4: Displays**](preparing-replication-package-step4): All figures and tables are written out to clearly identified external files, and the authors' versions, as used in the manuscript, are provided.  [▶](preparing-replication-package-step4)
+- [ ] [**Step 4: Displays**](preparing-replication-package-step4): All figures and tables are written out to clearly identified external files. The output folder is empty or dynamically created. The authors' versions, as used in the manuscript, are provided in a separate folder, so they can be compared.  [▶](preparing-replication-package-step4)
 - [ ] [**Step 5: Testing on trusted system (website)**](preparing-replication-package-step5): After all changes were made, the code was run using a trusted system, a certified ZIP file was created, and is provided instead of the original replication package (alternatives exist for certain situations).  [▶](preparing-replication-package-step5)
 - [ ] (usually not necessary) [**Finalize**](preparing-replication-package-finalize): Update the README with the necessary information about computer specifications, Docker image used, memory and disk space requirements, and expected runtime.  [▶](preparing-replication-package-finalize)
 </div>
@@ -436,9 +436,15 @@ Do not include the entire `renv` directory, in particular not the `renv/library`
 
 
 
-Displays (figures and tables) should be written out to external files, and the authors' versions, as used in the manuscript, should be provided. In the prototypical replication package structure above, these files would be in the `results` directory.
+Displays (figures and tables) should be written out to external files. The output folder should be empty or dynamically created, and the authors' versions, as used in the manuscript, should be provided in a separate folder. In the prototypical replication package structure above, tables and figures would be in the `results` directory.
 
 > Reference: <https://larsvilhuber.github.io/self-checking-reproducibility/03-automatically_saving_figures.html> and <https://github.com/labordynamicsinstitute/replicability-training/wiki/How-to-output-tables-and-figures>
+
+## Output folder
+
+The output folder should be **empty** in the replication package that is uploaded or tested. You can preserve your previous results in a separate folder (e.g. `results_reference`). This allows you, or the verification system, to clearly show that your code writes out those displays. 
+
+You can also simply create the output folder dynamically in your code if it does not exist, ensuring that it is always available for writing displays.
 
 ## Figures
 
