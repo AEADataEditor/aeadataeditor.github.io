@@ -1108,4 +1108,16 @@ var store = [{
         "tags": [],
         "url": "/talks/2027-01-05-dc",
         "teaser": "/images/assa-2027-th.jpg"
+      },{
+        "title": "How to have a reproducible mindset from the start of a research project: Part I",
+        "excerpt":"Date/Time Wednesday, January 20, 2027, 11:00 AM Eastern (10:00 AM Central, 8:00 AM Pacific), live over Zoom. The workshop is free and will be recorded. Register here to attend or to be notified when the recording is available. Abstract Open science principles require that you share your code and data...","categories": ["dataeditor"],
+        "tags": ["workshop"],
+        "url": "/talks/2027-01-20-econ4ua",
+        "teaser": "/images/econ4ua-th.jpg"
+      },{
+        "title": "How to have a reproducible mindset from the start of a research project: Part II",
+        "excerpt":"Date/Time Wednesday, January 27, 2027, 11:00 AM Eastern (10:00 AM Central, 8:00 AM Pacific), live over Zoom. The workshop is free and will be recorded. Register here to attend or to be notified when the recording is available. Abstract Making your research credible can be hard. Open science and journals...","categories": ["dataeditor"],
+        "tags": ["workshop"],
+        "url": "/talks/2027-01-27-econ4ua",
+        "teaser": "/images/econ4ua-th.jpg"
       }]

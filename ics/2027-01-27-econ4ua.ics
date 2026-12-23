@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AEA Data Editor//aeadataeditor.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-econ4ua@aeadataeditor.github.io
+DTSTAMP:20261223T020235Z
+DTSTART:20270127T160000Z
+DTEND:20270127T170000Z
+SUMMARY:How to have a reproducible mindset from the start of a research pro
+ ject: Part II
+LOCATION:Economists for Ukraine\, Online
+DESCRIPTION:Workshop\nMode: Online\nEvent information: https://econ4ua.org/
+ events/reproducible-mindset-ii-january-2027/\nMore information: https://ae
+ adataeditor.github.io/talks/2027-01-27-econ4ua
+URL:https://aeadataeditor.github.io/talks/2027-01-27-econ4ua
+END:VEVENT
+END:VCALENDAR
